@@ -2,7 +2,7 @@
 
 **Software & AI Engineer** from El Salvador 🇸🇻, now based in Germany 🇩🇪
 
-I build AI-powered and full-stack solutions that solve real business problems, with 5 years of professional experience: 4 as a Software Engineer and 1 as an AI Engineer.
+I build AI-powered and full-stack solutions that solve real business problems. I have 5 years of professional experience: 4 as a Software Engineer and 1 as an AI Engineer.
 
 ---
 
@@ -16,28 +16,24 @@ I build AI-powered and full-stack solutions that solve real business problems, w
 
 ### 🎯 Current Focus
 
-- 📍 Recently relocated to Germany and settled in
-- 🎓 Starting my master's degree soon
+- 📍 Recently relocated to Germany
+- 🎓 Starting an M.Sc. in Artificial Intelligence in April 2027
 - 🤖 Deepening my expertise in LLMs, RAG and production AI systems
 - 🇩🇪 Learning German
 
 ### 🔍 What I'm Looking For
 
-I'm open to **Software Engineer and AI Engineer** roles in Germany. I'd love to join a team building impactful AI products, where I can bring both technical depth and the ability to translate business needs into working solutions.
+I'm open to **Software Engineer and AI Engineer** roles in Germany, especially in English-speaking teams building AI products. I can combine technical depth with translating business needs into working solutions.
 
 ### 🎓 Education
 
 - B.Sc. Computer Engineering (Ingeniero Informático), Universidad Centroamericana José Simeón Cañas (UCA), El Salvador
 
-### 💡 Philosophy
-
-I believe in continuous improvement and approach every project with genuine passion. Whether I'm debugging complex systems or architecting new solutions, I'm always looking for ways to grow and deliver better results.
-
 ---
 
 ### 📫 Let's Connect
 
-Feel free to explore my repositories and reach out if you'd like to collaborate or talk about opportunities. Let's build something great together!
+Feel free to explore my repositories and reach out if you'd like to collaborate or talk about opportunities.
 
 
 ## 🌐 Socials:
